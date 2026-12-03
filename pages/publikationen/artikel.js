@@ -45,8 +45,8 @@ export default function Artikel() {
                     <ListIcon mt='1' as={NotAllowedIcon} color='red.500' />
                   }
                   <div>
-                    {article.link ? <Link href={article.link}>&raquo;{article.title}&laquo;</Link> : <span>&raquo;{article.title}&laquo;</span>}
-                    <span>, in:</span> <i>{article.parent}</i>
+                    {article.link ? <Link href={article.link}>&raquo;{article.title}&laquo;</Link> : <span>&raquo;<LinkedText text={article.title} />&laquo;</span>}
+                    <span>, in:</span> <i><LinkedText text={article.parent} /></i>
                     {article.additional ? <> <LinkedText text={article.additional} /></> : ''}
                     {article.issue ? <> <LinkedText text={article.issue} /></> : ''}
                     {article.details ? <>, <LinkedText text={article.details} /></> : ''}
