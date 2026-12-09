@@ -9,7 +9,11 @@ const options = {
   title: 'Chorleitung',
   description: 'Über das Chorsingen bei meinem Vater Karl-Heinz Kaiser bin ich in die Chorleitung quasi ›hineingewachsen‹. Nach ersten Chorleitungsversuchen vor den Chören meines Vaters habe ich im Anschluss daran mit 18 Jahren die ersten Chöre übernommen. Auf dieser Seite finden Sie Links zu den Chören, die ich leiten durfte und denen ich einige meiner schönsten Erlebnisse in meinem Leben verdanke. Darüber hinaus finden Sie hier Informationen zu dem von mir in Konzerten dirigierten Repertoire.',
   filter: 'chorleitung',
-  slug: '/chorleitung'
+  slug: '/chorleitung',
+  image: {
+    src: '/images/kaiser-chorleitung.jpg',
+    alt: 'Ulrich Kaiser beim Dirigieren eines Chores'
+  }
 }
 
 export default function Chorleitung() {
@@ -22,7 +26,7 @@ export default function Chorleitung() {
     </Head>
 
     <PageHeader options={ options } />
-    
+
     <Card direction={{ base: 'column', md: 'row' }} mb='20px' overflow='hidden' variant='outline'>
     < Link href='/chorleitung/choere'><Image
           src='/images/card-images/choere-Seite001.jpg'

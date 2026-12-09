@@ -5,3 +5,29 @@
   margin-top: 20px;
   margin-bottom: 20px;
 }
+
+.headerFigure {
+  flex: 0 0 280px;
+  max-width: 280px;
+  margin: 0;
+  text-align: center;
+}
+.headerImg {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+.headerCaption {
+  margin-top: 10px;
+  color: gray;
+  font-size: 0.85em;
+}
+
+@media (max-width: 768px) {
+  .headerFigure {
+    flex-basis: auto;
+    width: 70%;
+    max-width: 320px;
+  }
+}
