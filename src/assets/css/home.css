@@ -1,0 +1,303 @@
+/* =============================================================
+   Startseite – eigenständiges Stylesheet.
+   Entspricht exakt der bisherigen Next/Chakra-Darstellung
+   (Chakra-Grundstile + globals.css + homeImage/layout-Module).
+   ============================================================= */
+
+/* Landing Page Abstände – hier zentral anpassen
+   --home-top:  Abstand oben (Screen → Headertext)
+   --home-gap:  Abstand Headertext → Hausbild */
+:root {
+  --home-top: 0px;   /* Desktop: contentContainer gibt bereits 40px */
+  --home-gap: 20px;
+}
+@media (min-width: 1921px) {
+  :root { --home-top: 80px; } /* 4K: 40px (Container) + 80px = 120px gesamt */
+}
+@media (max-width: 999px) {
+  /* clamp gleicht den Sprung aus, wenn contentContainer sein Padding verliert */
+  :root { --home-top: clamp(20px, 4vw, 40px); }
+}
+
+/* --- Grundstile (bisher von Chakra UI gesetzt) --- */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  border-width: 0;
+  border-style: solid;
+  word-wrap: break-word;
+}
+html {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  touch-action: manipulation;
+}
+html, body {
+  max-width: 100vw;
+  height: 100%;
+  overflow-x: hidden;
+  position: relative;
+}
+body {
+  min-height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  font-feature-settings: "kern";
+  color: #1A202C;
+  background: #FFFFFF;
+  line-height: 1.5;
+}
+a {
+  background-color: transparent;
+  color: inherit;
+  text-decoration: inherit;
+}
+h1, h2 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-style: none;
+}
+
+/* --- Layout --- */
+.contentContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px 0 24px;
+}
+@media (max-width: 999px) {
+  .contentContainer {
+    padding: 0 24px;
+  }
+}
+
+/* --- Kopftext --- */
+.headerText {
+  font-style: italic;
+  text-align: center;
+  padding-top: var(--home-top);
+  padding-bottom: var(--home-gap);
+}
+.ukName {
+  font-weight: 300;
+  font-size: 2em;
+  margin: 0;
+}
+.hmtmFunctions {
+  margin-top: 15px;
+  margin-bottom: 0;
+  font-size: 1.2em;
+  font-style: normal;
+  color: rgb(81, 81, 81);
+}
+.hmtm {
+  margin-top: 0;
+  font-size: 1.2em;
+  font-style: normal;
+  color: rgb(81, 81, 81);
+}
+
+/* --- Haus --- */
+.homeImageContainer {
+  width: 100%;
+  position: relative;
+}
+.homeWImage {
+  width: 100%;
+  display: none;
+}
+.homeWoImage {
+  width: 100%;
+  display: block;
+}
+
+.homeGrid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(40, 1fr);
+  grid-template-rows: repeat(20, 1fr);
+}
+._d1 {
+  grid-column: 18/23;
+  grid-row: 6/8;
+  margin: -2% 15% 2% 10%;
+}
+._11 {
+  grid-column: 10/17;
+  grid-row: 9/11;
+  margin: 0 10%;
+}
+._12 {
+  grid-column: 10/17;
+  grid-row: 12/14;
+  margin: 0 10%;
+}
+._21 {
+  grid-column: 18/23;
+  grid-row: 9/11;
+  margin: -2% 15% 2% 10%;
+}
+._22 {
+  grid-column: 18/23;
+  grid-row: 12/14;
+  margin: -2% 15% 2% 10%;
+}
+._31 {
+  grid-column: 24/31;
+  grid-row: 9/11;
+  margin: 0 13% 0 8%;
+}
+._32 {
+  grid-column: 24/31;
+  grid-row: 12/14;
+  margin: 0 13% 0 8%;
+}
+._ul {
+  grid-column: 24/30;
+  grid-row: 17/19;
+}
+._ur {
+  grid-column: 11/17;
+  grid-row: 17/19;
+}
+
+a.window, a.windowULeft, a.windowURight {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  background-color: #fbffff;
+  border: 2px solid rgb(0, 58, 102);
+  border-radius: 4px;
+  transition: 500ms background ease-in-out;
+  transition-delay: 500ms;
+  cursor: pointer;
+  font-size: 1em;
+  text-decoration: none;
+  color: black;
+  margin-top: -6%;
+}
+a.window:hover, a.windowULeft:hover, a.windowURight:hover {
+  border-color: gray;
+  background-color: rgb(255, 249, 214);
+  transition-delay: 0s;
+  color: black;
+  font-weight: bolder;
+}
+a.windowULeftText, a.windowURightText {
+  display: block;
+  padding-top: 6px;
+  font-size: 1em;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+}
+a.windowULeftText:hover, a.windowURightText:hover {
+  font-weight: bolder;
+}
+
+img.windowULeftImage, img.windowURightImage {
+  max-width: 100%;
+  background-color: transparent;
+  border: 0;
+}
+
+/* Tablet ≤ 1120px */
+@media (max-width: 1120px) {
+  .hmtmFunctions {
+    font-size: 0.9em;
+  }
+  .hmtm {
+    font-size: 0.9em;
+  }
+  .window, .windowULeftText, .windowURightText {
+    font-size: 0.9em !important;
+  }
+}
+@media (max-width: 999px) {
+  .window, .windowULeftText, .windowURightText {
+    font-size: 0.8em !important;
+  }
+}
+@media (max-width: 900px) {
+  .window, .windowULeftText, .windowURightText {
+    font-size: 0.7em !important;
+  }
+}
+@media (max-width: 800px) {
+  .window, .windowULeftText, .windowURightText {
+    font-size: 0.6em !important;
+  }
+}
+
+/* Mobile ≤ 700px */
+@media (max-width: 700px) {
+  .homeGrid {
+    position: static;
+    padding: 36px 16% 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .homeGrid > div {
+    margin: 0;
+    border: solid 1px gray;
+    width: 100%;
+  }
+  .homeWoImage {
+    display: none;
+  }
+  .homeWImage {
+    display: block;
+  }
+  a.window, a.windowULeftText, a.windowURightText {
+    margin: 0;
+    border: 0;
+    height: 3em;
+    font-size: 1em !important;
+  }
+  a.windowULeftText, a.windowURightText {
+    padding-top: 10px;
+  }
+  a.windowULeftText:hover, .windowURightText:hover {
+    border-color: gray;
+    background-color: rgb(255, 249, 214);
+    transition-delay: 0s;
+    color: black;
+    font-weight: bolder;
+  }
+  .windowULeft, .windowURight {
+    display: none !important;
+  }
+}
+
+/* --- Footer --- */
+.footerDiv {
+  margin-top: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footerLink {
+  display: block;
+  padding-right: 2px;
+  margin: 6px;
+  color: black;
+  text-decoration: none;
+}
+.footerLink:hover {
+  text-decoration: underline;
+}

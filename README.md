@@ -6,27 +6,25 @@ Persönliche Homepage von Prof. Dr. Ulrich Kaiser (Musiktheorie, OER, Publikatio
 
 ## Stack
 
-- [Next.js](https://nextjs.org/) 16 (Static Export)
-- [Chakra UI](https://chakra-ui.com/) v2
-- CSS Modules
-- Statische JSON-Dateien als Content-Layer
+- Statischer Seitengenerator in reinem Python (`build.py`, nur Standardbibliothek, keine Abhängigkeiten)
+- Seiten als HTML-Fragmente in `src/pages/` (Kopfdaten im Kommentar am Dateianfang)
+- Vorlagen in `src/templates/`, CSS/JS in `src/assets/`
+- Inhalte als JSON in `data/` (Menü: `navigation.json`, Weiterleitungen: `redirects.json`)
+- Dateien aus `public/` werden unverändert übernommen
 
-## Lokales Setup
-
-```bash
-npm install
-npm run dev
-```
-
-Die Seite ist unter `http://localhost:3000` erreichbar.
-
-## Build
+## Lokal arbeiten
 
 ```bash
-npm run build
+python build.py          # einmal bauen
+python build.py --watch  # bei jeder Änderung neu bauen
 ```
 
-Der statische Export wird in `/out` generiert und kann direkt auf einem Webserver deployt werden.
+In VS Code startet der Watch-Modus beim Öffnen des Ordners automatisch (`.vscode/tasks.json`).
+Vorschau mit der Erweiterung Live Server („Go Live“), die `out/` ausliefert.
+
+## Build & Deployment
+
+Jeder Push auf `main` baut die Seite per GitHub Actions (`python build.py`) und veröffentlicht `out/` auf GitHub Pages.
 
 ## Hinweise
 

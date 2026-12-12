@@ -11,8 +11,7 @@
 # testing
 /coverage
 
-# next.js
-/.next/
+# Build-Ausgabe (build.py)
 /out/
 
 # production

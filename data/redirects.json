@@ -1,0 +1,14 @@
+{
+  "/person/": "/person/profil/",
+  "/angebote/beitraege/": "/angebote/vortraege/",
+  "/publikationen/verlage/": "/publikationen/buecher/",
+  "/publikationen/gelegenheiten/": "/publikationen/interviews/",
+  "/publikationen/online/wikimedia/": "/publikationen/artikel/wikimedia/",
+  "/publikationen/online/freiheitlehreurheberrecht/": "/publikationen/artikel/freiheit-der-lehre/",
+  "/unterricht/hmtm/": "/unterricht/auszeichnungen/",
+  "/wissenschaft/profil/": "/wissenschaft/forschungsprofil/",
+  "/wissenschaft/hilfsmittel/": "/wissenschaft/",
+  "/wissenschaft/hilfsmittel/kommunikation/": "/wissenschaft/kommunikation/",
+  "/wissenschaft/hilfsmittel/herausgeber/": "/wissenschaft/herausgeber/",
+  "/wissenschaft/hilfsmittel/urheberrecht/": "/wissenschaft/urheberrecht/"
+}

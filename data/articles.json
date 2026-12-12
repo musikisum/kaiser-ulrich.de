@@ -37,7 +37,8 @@
     "additional": "",
     "issue": "(= GMTH Proceedings 2021)",
     "details": "S. 255‒294",
-    "link": "https://www.gmth.de/proceedings/artikel/334.aspx"
+    "link": "https://www.gmth.de/proceedings/artikel/334.aspx",
+    "local": "/publikationen/fischer-mozart-musikwissenschaft/"
   },
   {
     "title": "Der Seitensatz. Zur Karriere eines dogmatischen Begriffs",
@@ -69,7 +70,8 @@
     "additional": "",
     "issue": "(mtad012 - no open access)",
     "details": "Published: 22 August 2023",
-    "link": "https://academic.oup.com/mts/advance-article-abstract/doi/10.1093/mts/mtad012/7248518?redirectedFrom=fulltext"
+    "link": "https://academic.oup.com/mts/advance-article-abstract/doi/10.1093/mts/mtad012/7248518?redirectedFrom=fulltext",
+    "access": "closed"
   },
   {
     "title": "Blended Learning im Musiktheorieunterricht",
@@ -165,7 +167,7 @@
     "additional": null,
     "issue": "(2018)",
     "details": "Blockbeitrag zur Einführung sogenannter Upload-Filter im Rahmen der EU-Urheberrechtsreform",
-    "link": "/publikationen/online/wikimedia"
+    "link": "/publikationen/artikel/wikimedia/"
   },
   {
     "title": "Freiheit der Lehre und das Urheberrecht",
@@ -173,7 +175,7 @@
     "additional": null,
     "issue": null,
     "details": "",
-    "link": "/publikationen/online/freiheitlehreurheberrecht"
+    "link": "/publikationen/artikel/freiheit-der-lehre/"
   },
   {
     "title": "Vom Satzmodell zum Modell",
@@ -293,7 +295,8 @@
     "additional": null,
     "issue": null,
     "details": "München 2008, S. 12–19",
-    "link": ""
+    "link": "",
+    "access": "closed"
   },
   {
     "title": "Manche halten Musiktheorie für reine Zeitverschwendung",
@@ -309,7 +312,8 @@
     "additional": null,
     "issue": null,
     "details": "Berlin 2007, S. 5–79",
-    "link": ""
+    "link": "",
+    "access": "closed"
   },
   {
     "title": "Was ist ein musikalisches Modell?",
@@ -365,7 +369,8 @@
     "additional": null,
     "issue": null,
     "details": "Mainz 2001, S. 111–115",
-    "link": ""
+    "link": "",
+    "access": "closed"
   },
   {
     "title": "Sonatenform in den Unterricht? - Sonatenform in den Unterricht! Probleme und Chancen im Umgang mit klassischer Musik",
@@ -373,7 +378,8 @@
     "additional": null,
     "issue": "4/2000",
     "details": "S. 30–37",
-    "link": ""
+    "link": "",
+    "access": "closed"
   },
   {
     "title": "Musiktheorie in der Instrumentalausbildung",

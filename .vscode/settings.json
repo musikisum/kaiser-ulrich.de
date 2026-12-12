@@ -1,4 +1,7 @@
 {
+  "liveServer.settings.root": "/out",
+  "liveServer.settings.wait": 300,
+  "liveServer.settings.ignoreFiles": [".vscode/**", "src/**", "data/**", "public/**", "**/*.py"],
   "cSpell.words": [
     "Accordion",
     "articles",

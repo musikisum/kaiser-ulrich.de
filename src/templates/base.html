@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{doctitle}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<link rel="icon" href="/images/icon.png">
+<link rel="stylesheet" href="{{ asset css/page.css }}">
+<script>document.documentElement.classList.add('js')</script>
+<script src="{{ asset js/site.js }}" defer></script>
+{{head}}
+</head>
+<body>
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-name" href="/">Prof. Dr. Ulrich Kaiser <span class="site-name__sub">Open Educational Resources / Musiktheorie</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptnavigation">
+      <span class="nav-toggle__icon" aria-hidden="true"></span>Menü
+    </button>
+    <nav id="hauptnavigation" class="main-nav" aria-label="Hauptnavigation">{{mainnav}}</nav>
+  </div>
+</header>
+
+<div class="page">
+  {{subnav}}
+  <main id="inhalt" class="content">
+    {{breadcrumb}}
+    <h1 class="page-title">{{title}}</h1>
+    {{content}}
+  </main>
+</div>
+
+<footer class="site-footer">
+  <a href="/impressum/">Impressum</a>
+  <a href="/datenschutz/">Datenschutz</a>
+  <a href="/sitemap/">Sitemap</a>
+</footer>
+</body>
+</html>

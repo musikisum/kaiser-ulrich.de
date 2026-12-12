@@ -1,0 +1,77 @@
+[
+  {
+    "title": "Person",
+    "path": "/person/",
+    "url": "/person/profil/",
+    "pages": [
+      { "title": "Profil", "url": "/person/profil/" },
+      { "title": "Lebenslauf", "url": "/person/vita/" },
+      { "title": "Open Education", "url": "/person/oep-oer/" }
+    ]
+  },
+  {
+    "title": "Wissenschaft",
+    "path": "/wissenschaft/",
+    "pages": [
+      { "title": "Forschungsprofil", "url": "/wissenschaft/forschungsprofil/" },
+      { "title": "Betreuungen", "url": "/wissenschaft/betreuungen/" },
+      { "title": "Kommunikation", "url": "/wissenschaft/kommunikation/" },
+      { "title": "Herausgeber", "url": "/wissenschaft/herausgeber/" },
+      { "title": "Urheberrecht", "url": "/wissenschaft/urheberrecht/" }
+    ]
+  },
+  {
+    "title": "Publikationen",
+    "path": "/publikationen/",
+    "pages": [
+      { "title": "Bücher & Hefte", "url": "/publikationen/buecher/" },
+      { "title": "Artikel", "url": "/publikationen/artikel/" },
+      { "title": "Fischer & Mozart", "url": "/publikationen/fischer-mozart-musikwissenschaft/" },
+      { "title": "OpenBooks", "url": "/publikationen/openbooks/" },
+      { "title": "Musik", "url": "/publikationen/musik/" },
+      { "title": "Tutorials", "url": "/publikationen/tutorials/" },
+      { "title": "Interviews", "url": "/publikationen/interviews/" }
+    ]
+  },
+  {
+    "title": "Projekte",
+    "path": "/projekte/",
+    "pages": [
+      { "title": "GeZuMu", "url": "/projekte/gezumu/" },
+      { "title": "Open Music Academy", "url": "/projekte/openmusicacademy/" },
+      { "title": "ELMU", "url": "/projekte/elmu/" }
+    ]
+  },
+  {
+    "title": "Unterricht",
+    "path": "/unterricht/",
+    "pages": [
+      { "title": "Lehrveranstaltungen", "url": "/unterricht/" },
+      { "title": "Evaluationen", "url": "/unterricht/evaluation/" },
+      { "title": "Auszeichnungen", "url": "/unterricht/auszeichnungen/" }
+    ]
+  },
+  {
+    "title": "Angebote",
+    "path": "/angebote/",
+    "pages": [
+      { "title": "Fortbildungen", "url": "/angebote/fortbildungen/" },
+      { "title": "Vorträge", "url": "/angebote/vortraege/" },
+      { "title": "Slides online", "url": "/angebote/slides-online/" },
+      { "title": "WebDoc", "url": "/angebote/webdoc/" }
+    ]
+  },
+  {
+    "title": "Chorleitung",
+    "path": "/chorleitung/",
+    "pages": [
+      { "title": "Chöre", "url": "/chorleitung/choere/" },
+      { "title": "Repertoire", "url": "/chorleitung/repertoire/" }
+    ]
+  },
+  {
+    "title": "Gesang",
+    "path": "/gesang/",
+    "pages": []
+  }
+]
