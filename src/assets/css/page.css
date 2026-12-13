@@ -366,14 +366,17 @@ sup { line-height: 0; }
 
 /* Bücher und Hefte mit Cover */
 .content .books { list-style: none; padding: 0; }
-.books li { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 20px; align-items: start; padding: 14px 0; margin: 0 !important; border-bottom: 1px solid var(--line); }
+.books > li { display: grid; grid-template-columns: 90px minmax(0, 1fr); gap: 20px; align-items: start; padding: 14px 0; margin: 0 !important; border-bottom: 1px solid var(--line); }
 .books__cover img { width: 90px; border: 1px solid var(--line); box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12); }
 .books li p { margin: 0; line-height: 1.5; }
 
 /* CD-Titelliste */
-.tracklist { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 8px 32px; font-size: 0.95rem; margin-bottom: 1em; }
-.tracklist ol { margin-bottom: 0.6em; }
-.tracklist p { margin-bottom: 0.3em !important; }
+.tracklist { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 32px; font-size: 0.95rem; }
+.books .tracklist p { padding: 6px 8px; border-bottom: 2px solid var(--navy); background: var(--sky); }
+.content .tracklist ol { list-style: none; counter-reset: track; padding: 0; margin: 0 0 1.2em; }
+.content .tracklist ol li { counter-increment: track; display: flex; gap: 10px; margin: 0; padding: 4px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.tracklist ol li:nth-child(even) { background: var(--sky-light); }
+.tracklist ol li::before { content: counter(track) "."; flex: 0 0 1.6em; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* Hervorgehobener Beitrag (Publikationen) */
 .content a.feature {
