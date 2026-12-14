@@ -238,6 +238,15 @@ table { border-collapse: collapse; }
 
 .badge--open { background: #e2f2e3; color: #2e6b31; }     /* frei zugänglich */
 .badge--closed { background: #f7e3e0; color: #8e3328; }   /* kein freier Zugang */
+/* Betreuungen: Intensität = akademische Stufe, Sand = Lehramt */
+.badge--zula      { background: #f3ead8; color: #7a5a1e; }  /* Sand / Ocker */
+.badge--bachelor  { background: var(--sky); color: var(--navy); }
+.badge--master    { background: #c9dde6; color: #1f4f6e; }  /* Stahlblau */
+.badge--diplom    { background: #e4e3f1; color: #4a4a7a; }  /* Schiefer-Lavendel */
+.badge--promotion { background: var(--navy); color: #fff; }
+.badge--zula, .badge--bachelor, .badge--master, .badge--diplom, .badge--promotion {
+  min-width: 6.2em; text-align: center; margin-right: 0.3em;
+}
 .content a.badge--link { text-decoration: none; background: var(--navy); color: #fff; }
 .content a.badge--link:hover { background: var(--accent-strong); color: #fff; }
 
