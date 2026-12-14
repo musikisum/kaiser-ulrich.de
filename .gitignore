@@ -3,6 +3,9 @@
 # claude.ai
 /.claude
 
+/.vscode/
+.vscode/settings.json
+
 # dependencies
 /node_modules
 /.pnp

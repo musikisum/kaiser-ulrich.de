@@ -1,4 +1,8 @@
 {
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
   "liveServer.settings.root": "/out",
   "liveServer.settings.wait": 300,
   "liveServer.settings.ignoreFiles": [".vscode/**", "src/**", "data/**", "public/**", "**/*.py"],
