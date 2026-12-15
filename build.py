@@ -435,6 +435,14 @@ def layout_day(events):
     return result
 
 
+def course_link(item):
+    """Optionale Seminarseite einer Lehrveranstaltung (Property "Link" in unterricht.json)."""
+    href = (item.get('Link') or '').strip()
+    if href and not href.startswith(('https://', 'http://', '/')):
+        raise BuildError(f'unterricht.json: Link bei »{item.get("Title")}« muss mit https:// beginnen: {href}')
+    return href
+
+
 def week_calendar(semester):
     hours = list(range(CAL_START, CAL_END))
     height = len(hours) * CAL_HOUR_PX
@@ -464,8 +472,17 @@ def week_calendar(semester):
             # Zeilen, die unter die Zeitangabe passen; Rest wird mit »…« abgeschnitten
             box_h = (bottom - top) / 60 * CAL_HOUR_PX
             clamp = max(1, int((box_h - 6 - 14) // 15))
-            boxes.append(f'<div class="cal__event" style="{style}" title="{esc(e["item"]["Title"])} ({t} Uhr)">'
-                         f'<small>{t}</small><b style="-webkit-line-clamp:{clamp};line-clamp:{clamp}">{esc(e["item"]["Title"])}</b></div>')
+            href = course_link(e['item'])
+            hint = ' – zur Seminarseite' if href else ''
+            arrow = ' <span aria-hidden="true">↗</span>' if href else ''
+            attrs = f'style="{style}" title="{esc(e["item"]["Title"])} ({t} Uhr){hint}"'
+            inner = (f'<small>{t}{arrow}</small>'
+                     f'<b style="-webkit-line-clamp:{clamp};line-clamp:{clamp}">{esc(e["item"]["Title"])}</b>')
+            if href:
+                target = ' target="_blank" rel="noopener"' if is_external(href) else ''
+                boxes.append(f'<a class="cal__event" href="{esc(href)}"{target} {attrs}>{inner}</a>')
+            else:
+                boxes.append(f'<div class="cal__event" {attrs}>{inner}</div>')
         cols.append(f'<div class="cal__col" style="height:{height}px">{lines}{"".join(boxes)}</div>')
     return '<div class="cal-wrap"><div class="cal">' + ''.join(cols) + '</div></div>'
 
@@ -501,7 +518,9 @@ def c_courses(arg, page, site):
             if day != last_day:
                 parts.append(f'<h3 class="course-day">{esc(day)}</h3>')
                 last_day = day
-            parts.append(f'<div class="course"><p class="course__title">{esc(item["Title"])}</p>'
+            href = course_link(item)
+            title = link(href, esc(item['Title'])) if href else esc(item['Title'])
+            parts.append(f'<div class="course"><p class="course__title">{title}</p>'
                          f'<p class="course__meta">{esc(day)} | Beginn: {esc(item.get("Start"))} Uhr'
                          f'{esc(course_duration(item.get("Duration"), item.get("Title")))}</p>'
                          f'<p>{md(item.get("Description"))}</p></div>')

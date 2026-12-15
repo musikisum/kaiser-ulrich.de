@@ -10,6 +10,7 @@ Persönliche Homepage von Prof. Dr. Ulrich Kaiser (Musiktheorie, OER, Publikatio
 - Seiten als HTML-Fragmente in `src/pages/` (Kopfdaten im Kommentar am Dateianfang)
 - Vorlagen in `src/templates/`, CSS/JS in `src/assets/`
 - Inhalte als JSON in `data/` (Menü: `navigation.json`, Weiterleitungen: `redirects.json`)
+- Lehrveranstaltungen in `data/unterricht.json`: optionale Property `"Link": "https://…"` verlinkt den Kurs im Kalender und in der Liste mit seiner Seminarseite
 - Dateien aus `public/` werden unverändert übernommen
 
 ## Lokal arbeiten

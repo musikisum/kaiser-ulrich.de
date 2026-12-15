@@ -10,6 +10,7 @@
         "Duration": "1:30",
         "Category": "Hauptseminar",
         "Title": "Wissenschaftliches Arbeiten",
+        "Link": "https://openmusic.academy/docs/m179oT421jCaHj1NuckYTa/",
         "Description": "Was ist Wissenschaft? Was heißt es in der heutigen Zeit, wissenschaftlich zu arbeiten? Neben einer Klärung dieser grundlegenden Fragen liegt ein Schwerpunkt in diesem Seminar auf dem Recherchieren und Bewerten von Informationen. Dazu werden Datenbanken (OPAC, DBIS, EZB, Subito) und die Operatorensuche vorgestellt (auf Wikipedia, in Suchmaschinen und Webseiten wie z.B. JSTOR) sowie das prompten mit KI-Tools geübt (ChatGPT, Claude, Google AI u.a.). Darüber hinaus wird Raum gegeben, den Inhalt wissenschaftlicher Texte verschiedener Wissenschaftsspielarten zu erfassen und zu diskutieren (Hermeneutik, Konstruktivismus, Systemtheorie). Damit stehen jene Fähigkeiten im Fokus, die in den sog. W-Seminaren in Gymnasien aktuell vermittelt werden sollen (Anwendungs- und Medienkompetenz, Reflexionskompetenz und Urteilskompetenz). Nicht zuletzt geht es um Fähigkeiten, die für das inhaltliche und technische Erstellen einer Zulassungs- oder Diplomarbeit essentiell sind. Das Seminar ist zur Vorbereitung des schriftlichen Staatsexamens (Analyse) geeignet, für Studierende des Studiengangs BA Musiktheorie ist es verpflichtend.",
         "DayOfWeek": "Dienstag"
       },
@@ -20,6 +21,7 @@
         "Duration": "1:30",
         "Category": "Seminar",
         "Title": "IM 1 – Projekt 1",
+        "Link": "",
         "Description": "In diesem Seminar werden Techniken der Orchesterbearbeitung vorgestellt und der Umgang mit der Open-Source-Software MuseScore erlernt. Ziel des Seminars ist es, eine Filmmusik für Orchester zu einem kurzen Film bzw. Filmausschnitt der Blender Foundation auszuarbeiten und das dafür notwendige Aufführungsmaterial zu erstellen (z.B. mit MuseScore). In einer Blockveranstaltung gegen Ende des Wintersemesters werden die Filmmusiken in einem kurzen Einstudierungsversuch live zum Film aufgeführt.",
         "DayOfWeek": "Dienstag"
       },
@@ -30,6 +32,7 @@
         "Duration": "2:15",
         "Category": "Projektseminar",
         "Title": "Open Educational Practices im Kontext der Digitalisierung / Projekt (IM 2)",
+        "Link": "",
         "Description": "Seit die UNESCO im Jahr 2002 den Begriff ›Open Educational Resources‹ (OER) geprägt hat, erhielt die dahinterliegende Idee auf internationaler Ebene Auftrieb. Ursache hierfür dürfte die wachsende Bedeutung digitaler Medien für das Lehren und Lernen gewesen sein. In Deutschland hielt man dagegen noch im Jahr 2011 das Thema OER für wenig zukunftsträchtig und den Mangel an digital verfügbaren Unterrichtsmaterialien für unproblematisch. Eine eklatante Fehleinschätzung, die spätestens 2020 durch die weltweite Ausbreitung des Virus SARS-CoV-2 (Corona-Pandemie) offensichtlich geworden ist und deren Revision seit 2021 nun auch in Deutschland zu einer verstärkten Förderung freier Bildungsmaterialien geführt hat. Dieses Seminar bietet eine Annäherung an die Themen ›Open Educational Practices‹ (OEP) und OER. Ziel ist es, ausgewählte Kontexte wie das Urheberrecht und Creative-Commons-Lizenzen zu besprechen, gängige Missverständnisse, Aspekte der Medienethik und der Medienkompetenz zu diskutieren und die Frage nach der gesellschaftlichen Relevanz von OEP zu stellen. Darüber hinaus soll es auch um die praktische Arbeit an OER gehen, also um das Besprechen und Realisieren einer eigenen Projektidee und nach Möglichkeit um die Veröffentlichung von Projektergebnissen auf der Open Music Academy.",
         "DayOfWeek": "Dienstag"
       },
@@ -40,6 +43,7 @@
         "Duration": "1:30",
         "Category": "Hauptseminar",
         "Title": "Musik der Romantik",
+        "Link": "https://openmusic.academy/docs/eBSWceMNVvH4XnH7hoAxZf/",
         "Description": "Dieses Seminar fokussiert Musik der Romantik (Schubert, Mendelssohn, Brahms, Bruckner usw.). Dabei geht es zum einen um analytische Zugänge, z.B. der Umgang mit Musik und Text (romantisches Kunstlied), mit komplexen Partituren usw. sowie um Aspekte der Stilübung. In der ersten Sitzung erfolgen Vorschläge für Seminarinhalte, die nach Wünschen der Teilnehmenden modifiziert werden können. Im Hinblick auf satztechnische Kompetenzen können im Rahmen einer Flipped-Classroom-Konzeption die folgenden Tonsatzaufgaben des Staatsexamens integriert werden: Alte Musik, Passacaglia, Fuge, Sonate, Romantik und Pop.",
         "DayOfWeek": "Donnerstag"
       },
@@ -50,6 +54,7 @@
         "Duration": "0:45",
         "Category": "Musik und Form",
         "Title": "Form und Formenlehre",
+        "Link": "https://openmusic.academy/docs/7jKhNxQRV6SEwbeEbznzek/",
         "Description": "In diesem Proseminar wird ein Überblick über musikalische Formmodelle gegeben und anhand zahlreicher Beispiele die Bedeutung von Modellen für die Formenanalyse veranschaulicht. Darüber hinaus kann der Frage Raum gegeben werden, welche Rolle Formenlehre für den Musikunterricht an allgemeinbildenden Schulen spielt bzw. spielen könnte und wie sich Formenlehre im Musikunterricht angemessen vermitteln lässt.",
         "DayOfWeek": "Donnerstag"
       },
@@ -60,6 +65,7 @@
         "Duration": "0:45",
         "Category": "Musiktheorien und ihre Methoden",
         "Title": "Musiktheorie und ihre Methoden",
+        "Link": "https://openmusic.academy/docs/DEbQsbeXoXk2DiRXzC2jfK/",
         "Description": "In diesem Proseminar werden verschiedene Analysemethoden zur Beschreibung von Musik vorgestellt und deren Anwendung anhand geeigneter Musik geübt. Ziel ist die Vermittlung eines Überblicks über das handwerkliche Rüstzeug, das im aktuellen Diskurs der Musiktheorie Anwendung findet. Darüber hinaus ist es Ziel des Seminars, ein Bewusstsein für das Zusammenspiel von Methoden und musiktheoretischen Aussagen (Theorie) zu stärken.",
         "DayOfWeek": "Donnerstag"
       },
@@ -70,6 +76,7 @@
         "Duration": "3:0",
         "Category": "Anderes",
         "Title": "Sprechstunden",
+        "Link": "",
         "Description": "Gebäude C, Videostudio, Raum 001–003",
         "DayOfWeek": "Freitag"
       }

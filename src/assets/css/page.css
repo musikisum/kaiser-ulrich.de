@@ -448,6 +448,12 @@ sup { line-height: 0; }
 .cal__event small { display: block; color: var(--muted); font-size: 0.7rem; }
 .cal__event b { font-weight: 600; font-size: 0.75rem; line-height: 15px; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
 .cal__event small { line-height: 14px; }
+/* Termine mit Seminarseite (Property "Link") */
+.content a.cal__event { color: var(--text); text-decoration: none; transition: background 150ms; }
+.content a.cal__event:hover, .content a.cal__event:focus-visible { background: #c9dde6; }
+.content a.cal__event b { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.content a.cal__event:hover b { color: var(--navy); }
+.cal__event:focus-visible { outline-offset: -2px; }
 .content .course-day { margin-top: 1.4em; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
 .course { padding: 10px 0; }
 .content .course p { margin-bottom: 0.3em; }
